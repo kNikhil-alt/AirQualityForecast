@@ -1,0 +1,52 @@
+Create a medium-complexity website that displays Air Quality Index (AQI) data and forecasts using a CSV dataset provided by me. The website should be functional, visually clean, but not too high-fidelity. Use HTML, CSS, and JavaScript (optionally Python with Flask or Streamlit if needed) to implement the following features:
+
+1. Dataset Upload:
+   - Allow the user to upload my CSV dataset (city_day.csv) containing columns: Date, City, AQI, PM2.5, PM10, NO2, SO2, CO, O3.
+
+2. City Selection:
+   - A dropdown menu to select the city from the dataset.
+   - When a city is selected, update all charts, tables, and advisories to reflect that city's data.
+
+3. Data Cleaning and Display:
+   - Automatically handle missing values (forward fill/backward fill) in the background.
+   - Display a table showing the first 10 rows of the selected city's AQI data.
+
+4. Charts and Visualizations:
+   - Line chart of AQI over time.
+   - Pie chart showing composition of pollutants (PM2.5, PM10, NO2, SO2, CO, O3) for the latest date.
+   - Bar chart showing top 10 most polluted days.
+   - Color-coded bar chart of predicted AQI for next 30 days with categories (Good, Moderate, Poor, etc.).
+
+5. AQI Health Recommendations:
+   - Provide general health advice based on AQI categories (Good, Satisfactory, Moderate, Poor, Very Poor, Severe).
+   - Include a table mapping AQI ranges to general health advice.
+   - **Provide specific recommendations for sensitive groups**:
+       - Asthma patients
+       - People with allergies
+       - Sinus sufferers
+       - Children
+       - Elderly
+       - Pregnant women
+   - Recommendations should include advice like limiting outdoor exposure, wearing masks, using air purifiers, avoiding strenuous activity, etc.
+
+6. Forecast Feature:
+   - Use LSTM (pre-trained in the backend or simple JS prediction) to predict AQI for the next 30 days.
+   - Display forecast in a table and color-coded bar chart.
+   - Provide health recommendations for each day based on predicted AQI and sensitive group advisories.
+
+7. Styling:
+   - Medium-level UI: clear layout, responsive design.
+   - Use CSS and optional Bootstrap for styling.
+
+8. Optional Enhancements:
+   - Hover effects on charts to show AQI values.
+   - Filter pollutants by type to update pie chart.
+   - Include a “Download Forecast Table” button as CSV.
+   - Include icons or color badges for health severity.
+
+Instructions for Replit AI:
+- Use the uploaded CSV dataset as the data source.
+- Make the website interactive and functional, not just static.
+- Include all charts, tables, and recommendations described above.
+- Use only open-source libraries if needed (e.g., Chart.js, Plotly, D3.js, or Flask/Streamlit if Python backend). 
+- Make the health advisory table dynamic based on AQI values and specific sensitive groups.
